@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Agua - Santa Matilde</title>
+</head>
+<body>
+<h2>Reporte de Problemas del Agua</h2>
+
+<form id="reportForm">
+<label>Nombre:<br><input id="name" required></label><br><br>
+
+<label>Tipo de problema:<br>
+<select id="issue">
+<option>No llega agua</option>
+<option>Agua sucia</option>
+<option>Poca presión</option>
+<option>Otra falla</option>
+</select></label><br><br>
+
+<label>Descripción:<br>
+<textarea id="desc"></textarea></label><br><br>
+
+<label>Fecha:<br><input type="date" id="date" required></label><br><br>
+
+<button type="submit">Enviar reporte</button>
+</form>
+
+<h3>Reportes guardados</h3>
+
+<table border="1" id="table">
+<tr><th>Nombre</th><th>Problema</th><th>Descripción</th><th>Fecha</th></tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
